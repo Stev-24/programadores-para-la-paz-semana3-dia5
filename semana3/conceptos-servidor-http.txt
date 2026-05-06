@@ -1,47 +1,54 @@
-Conceptos básicos de servidor y HTTP – Semana 3 Día 5
+Nombre del estudiante: Marcos Steven Diaz
+Fecha: 04/05/2026
+Nombre de la rama: stiven_diaz
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
-
-Responde con tus propias palabras.
-
-1. ¿Qué es un cliente en la web?
+¿Qué es un cliente en la web?
 
 Respuesta:
+Es la parte que hace solicitudes para acceder a información o servicios en internet, por ejemplo un navegador o una aplicación.
 
-2. ¿Qué es un servidor?
-
-Respuesta:
-
-3. ¿Qué es HTTP explicado de forma sencilla?
+¿Qué es un servidor?
 
 Respuesta:
+Es un sistema que recibe solicitudes de los usuarios, procesa la información y devuelve respuestas dependiendo de lo que se necesite.
 
-4. ¿Qué es una request o solicitud?
-
-Respuesta:
-
-5. ¿Qué es una response o respuesta?
+¿Qué es HTTP explicado de forma sencilla?
 
 Respuesta:
+Es el protocolo que permite la comunicación entre un cliente y un servidor para enviar y recibir información en la web.
 
-6. ¿Para qué sirve el método GET?
-
-Respuesta:
-
-7. ¿Para qué sirve el método POST?
+¿Qué es una request o solicitud?
 
 Respuesta:
+Es el mensaje que envía un cliente al servidor para pedir información o realizar una acción.
 
-8. ¿Qué hace el comando npm start en esta práctica?
-
-Respuesta:
-
-9. ¿Qué mensaje viste al abrir http://localhost:3000?
+¿Qué es una response o respuesta?
 
 Respuesta:
+Es la información que el servidor devuelve después de recibir y procesar una solicitud.
 
-10. ¿Cómo se relaciona un servidor con una plataforma participativa?
+¿Para qué sirve el método GET?
 
 Respuesta:
+Sirve para consultar o pedir información a un servidor.
+
+¿Para qué sirve el método POST?
+
+Respuesta:
+Sirve para enviar información o propuestas hacia el servidor.
+
+¿Qué hace el comando npm start en esta práctica?
+
+Respuesta:
+Ejecuta el archivo servidor.js y pone en funcionamiento el servidor local.
+
+¿Qué mensaje viste al abrir http://localhost:3000
+?
+
+Respuesta:
+Vi un mensaje de bienvenida relacionado con el servidor de participación.
+
+¿Cómo se relaciona un servidor con una plataforma participativa?
+
+Respuesta:
+El servidor permite recibir propuestas, mostrar información y responder solicitudes de los usuarios dentro de una plataforma digital.

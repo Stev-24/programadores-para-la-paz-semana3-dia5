@@ -1,21 +1,7 @@
-Reflexión sobre plataformas participativas – Semana 3 Día 5
-
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
-
-Escribe una reflexión de 6 a 8 líneas respondiendo:
-
-¿Por qué una plataforma participativa debe permitir consultar información y también enviar propuestas o mensajes de la comunidad?
-
-En tu respuesta menciona al menos dos de estas ideas:
-
-- participación ciudadana
-- acceso a la información
-- confianza comunitaria
-- claridad en las respuestas
-- recepción de propuestas
-- transparencia
-- responsabilidad digital
+Nombre del estudiante: Marcos Steven Diaz
+Fecha: 04/05/2026
+Nombre de la rama: stiven_diaz
 
 Respuesta:
+
+Considero que una plataforma participativa debe permitir tanto consultar información como enviar propuestas porque eso fortalece la participación ciudadana y la comunicación entre las personas y la comunidad. Cuando una plataforma brinda acceso claro a la información, las personas pueden entender mejor lo que sucede y tomar decisiones más responsables. Además, permitir el envío de propuestas ayuda a que la comunidad se sienta escuchada y valorada. También es importante que existan respuestas claras para generar confianza comunitaria y transparencia. De esta manera, la tecnología no solo sirve para informar, sino también para construir espacios digitales más responsables y participativos.
